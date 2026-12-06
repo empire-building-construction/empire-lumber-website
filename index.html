@@ -89,8 +89,8 @@ h1,h2,h3,h4{font-family:var(--head);color:var(--char);font-weight:700;line-heigh
 /* hero */
 .hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:center;color:#fff;overflow:hidden;background:#222}
 .hero picture,.hero .bg{position:absolute;inset:0}
-.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;filter:saturate(.85) brightness(.9)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.35) 100%)}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:saturate(1.05)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.4) 55%,rgba(0,0,0,.12) 100%)}
 .hero .wrap{position:relative;z-index:2;padding:150px 0 110px}
 .hero h1{color:#f7f7f7;font-size:clamp(44px,7vw,84px);font-variant:small-caps;letter-spacing:.5px;max-width:900px}
 .hero h1 span{color:var(--gold)}
@@ -299,7 +299,7 @@ footer p{margin:0 0 6px}
 
 <main id="home">
   <section class="hero">
-    <div class="bg"><img src="img/hero-lumber-2000.jpg" srcset="img/hero-lumber-900.jpg 900w, img/hero-lumber-2000.jpg 2000w" sizes="100vw" alt="Stacks of lumber"></div>
+    <div class="bg"><img src="img/hero-lumber-2000.jpg" srcset="img/hero-lumber-900.jpg 900w, img/hero-lumber-2000.jpg 2000w" sizes="100vw" alt="A house frame going up at sunset"></div>
     <div class="wrap">
       <div class="eyebrow"><span class="hide-sm">Lumber Yard &amp; Hardware Store &middot; </span>Parker, South Dakota</div>
       <h1>Great Prices. <span>Better Service.</span></h1>
